@@ -1,0 +1,3 @@
+Dọn src/pricing.js đúng một bước nhỏ: <tên bước, ví dụ: đặt tên rõ nghĩa cho các biến k, t, m, s và đổi == thành ===>.
+Giữ nguyên hành vi, kể cả các chỗ lạ đã ghi trong test/<tệp test bao quanh>. Không sửa test, không sửa tệp nào khác ngoài src/pricing.js.
+Chạy npm test rồi dừng cho mình xem diff. Không commit, chưa làm bước tiếp theo.
